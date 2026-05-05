@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on agentic AI engineering, Python, FastAPI, OpenAI Responses API, MCP, LangChain, RAG, vector embeddings, Azure, containers, observability, and cloud-native AI systems."
+    />
+    <title>Dev Kumar | Agentic AI Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Python / Agent orchestration / MCP / RAG / Azure</p>
+            <h1>
+              I build AI systems that stay
+              <span id="dynamicText" class="dynamic-text">useful after the first prompt.</span>
+            </h1>
+            <p class="hero-lede">
+              Agentic AI engineer building production LLM systems with Python, FastAPI, OpenAI Responses API, tool-use,
+              MCP-style integrations, vector embeddings, RAG, Azure services, containers, and observable deployment
+              loops. I like turning uncertain workflows into agents with clear tools, bounded context, measured output,
+              and operational discipline.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="agent-console reveal" aria-label="Agentic AI engineering console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>planner</span>
+                <strong>multi-step workflows, specialist agents, tool routing</strong>
+              </div>
+              <div class="console-row">
+                <span>tools</span>
+                <strong>function calling, MCP resources, JSON-RPC boundaries</strong>
+              </div>
+              <div class="console-row">
+                <span>memory</span>
+                <strong>embeddings, semantic search, context windows, RAG</strong>
+              </div>
+              <div class="console-row">
+                <span>runtime</span>
+                <strong>Azure Functions, Container Apps, Docker, Kubernetes</strong>
+              </div>
+              <div class="console-row">
+                <span>signal</span>
+                <strong>eval harnesses, traces, latency, idempotency</strong>
+              </div>
+            </div>
+            <div class="quality-panel">
+              <span>agent reliability</span>
+              <div class="meter"><i></i></div>
+              <strong>tools bounded, context measured, actions traceable</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>35%</strong>
+          <span>recommendation accuracy lift</span>
+        </div>
+        <div class="metric">
+          <strong>99.9%</strong>
+          <span>uptime for agent services</span>
+        </div>
+        <div class="metric">
+          <strong>1K+</strong>
+          <span>daily agent invocations</span>
+        </div>
+        <div class="metric">
+          <strong>500K+</strong>
+          <span>monthly requests supported</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Agent architecture habit</p>
+            <h2>Plans, tools, memory, and deployment feedback in one loop</h2>
+            <p>
+              I keep coming back to the systems work behind useful AI: the tool contract, the retrieval boundary, the
+              idempotent action, the context budget, and the trace that explains why an agent chose a step. That is where
+              prototypes become software teams can trust.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="agent-diagram" viewBox="0 0 1180 600" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Agentic AI system architecture</title>
+              <desc id="diagramDesc">
+                Diagram showing user intent flowing through an agent planner, tool gateway, retrieval memory, cloud
+                runtime, evaluation and tracing feedback, and idempotent action execution.
+              </desc>
+              <defs>
+                <linearGradient id="agentFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#30d8c4" />
+                  <stop offset="38%" stop-color="#f6c85f" />
+                  <stop offset="72%" stop-color="#83a8ff" />
+                  <stop offset="100%" stop-color="#ff7b92" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line" d="M196 174 C290 112, 410 128, 492 200" />
+              <path class="flow-line" d="M510 244 C574 324, 704 326, 790 254" />
+              <path class="flow-line" d="M812 222 C876 170, 956 178, 1028 232" />
+              <path class="branch-line blue" d="M376 332 C466 452, 626 484, 760 418" />
+              <path class="branch-line pink" d="M640 398 C748 494, 894 466, 1000 374" />
+              <path class="branch-line green" d="M580 168 C664 86, 800 92, 890 158" />
+
+              <g class="node cyan" transform="translate(58 112)">
+                <rect width="178" height="132" rx="8" />
+                <text x="89" y="50" text-anchor="middle">Intent</text>
+                <text x="89" y="84" text-anchor="middle">user | event</text>
+              </g>
+
+              <g class="node yellow" transform="translate(414 134)">
+                <rect width="220" height="142" rx="8" />
+                <text x="110" y="52" text-anchor="middle">Planner</text>
+                <text x="110" y="86" text-anchor="middle">agent loop | policy</text>
+              </g>
+
+              <g class="node green" transform="translate(760 176)">
+                <rect width="222" height="142" rx="8" />
+                <text x="111" y="52" text-anchor="middle">Tool gateway</text>
+                <text x="111" y="86" text-anchor="middle">MCP | functions</text>
+              </g>
+
+              <g class="node pink" transform="translate(922 296)">
+                <rect width="210" height="126" rx="8" />
+                <text x="105" y="48" text-anchor="middle">Actions</text>
+                <text x="105" y="80" text-anchor="middle">idempotent writes</text>
+              </g>
+
+              <g class="node blue" transform="translate(170 304)">
+                <rect width="230" height="138" rx="8" />
+                <text x="115" y="50" text-anchor="middle">Retrieval memory</text>
+                <text x="115" y="84" text-anchor="middle">vectors | RAG</text>
+              </g>
+
+              <g class="node teal" transform="translate(512 398)">
+                <rect width="236" height="128" rx="8" />
+                <text x="118" y="48" text-anchor="middle">Runtime</text>
+                <text x="118" y="80" text-anchor="middle">Azure | containers</text>
+              </g>
+
+              <g class="node violet" transform="translate(700 74)">
+                <rect width="216" height="112" rx="8" />
+                <text x="108" y="44" text-anchor="middle">Evaluation</text>
+                <text x="108" y="74" text-anchor="middle">traces | harnesses</text>
+              </g>
+
+              <g class="note" transform="translate(52 476)">
+                <rect width="390" height="92" rx="8" />
+                <text class="note-title" x="24" y="33">WORK I KEEP CHOOSING</text>
+                <text class="note-line" x="24" y="61">make agent decisions inspectable</text>
+              </g>
+
+              <g class="trace" transform="translate(800 458)">
+                <rect width="306" height="86" rx="8" />
+                <text class="trace-title" x="22" y="34">prompt - tool - trace</text>
+                <text class="trace-line" x="22" y="61">the failure path teaches the next build</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Constrain the tool</h3>
+              <p>
+                Agents are safer when every tool has typed inputs, clear side effects, idempotency keys, and a boundary
+                between actions and read-only resources.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Shape the context</h3>
+              <p>
+                Good retrieval is product engineering: embeddings, metadata, ranking, prompt templates, and context
+                windows working together instead of hoping a model guesses.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Observe the loop</h3>
+              <p>
+                A useful agent needs logs, traces, evals, latency budgets, and deployment discipline so each failure
+                becomes evidence for the next release.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>Production agents, retrieval systems, cloud deployment, and operational AI workflows</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer (Agentic AI / GenAI)</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Architected and built an AI hiring agent using Python (FastAPI) with multi-step agentic workflows in
+                    an orchestrator-worker topology, a coordinator agent delegating to job-analysis, candidate-ranking,
+                    scheduling, and ATS-action specialist agents, orchestrating LLM calls (OpenAI Responses API),
+                    tool-use, and context engineering across candidate matching, screening Q&amp;A, and interview
+                    scheduling.
+                  </li>
+                  <li>
+                    Prototyped an MCP (Model Context Protocol) server exposing recruiting tools (search_candidates,
+                    get_candidate_match_score, create_interview_slot) and read-only resources (candidate profiles, job
+                    descriptions, pipeline stages) over JSON-RPC, fixed a duplicate-tool-call bug from session retries by
+                    adding idempotency keys (candidateId + jobId + requestedTime + toolCallId) and separating
+                    state-changing tools from side-effect-free MCP resources.
+                  </li>
+                  <li>
+                    Implemented vector embedding pipelines and prompt engineering workflows for candidate-to-job semantic
+                    matching, boosting recommendation accuracy 35% through embedding-based similarity scoring, RAG over
+                    candidate profiles, and structured prompt templates with context window management.
+                  </li>
+                  <li>
+                    Deployed agent services on Azure with environment-specific config separation, dev/staging/prod
+                    connection strings, API base URLs, feature flags injected via App Service / Function App settings;
+                    used Azure Functions for event-driven jobs (queue processing, scheduled syncs) and Azure Container
+                    Apps for long-running agent containers, sustaining 99.9% uptime at sub-800ms p95 latency for 1K+
+                    daily agent invocations.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer (AI/Backend)</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Engineered Python and Node.js backends powering AI-augmented learning workflows on Azure with
+                    Container Apps and Functions, applying environment-specific config injection (App Settings,
+                    connection strings, feature flags) and CI/CD pipelines for dev/staging/prod promotion across 500K+
+                    monthly requests.
+                  </li>
+                  <li>
+                    Built recommendation logic using embedding-based similarity over learner-engagement signals, applying
+                    ML feature engineering and ranking algorithms to surface contextually relevant content to users.
+                  </li>
+                  <li>
+                    Implemented Redis-backed caching layers for high-throughput data access patterns and integrated
+                    cloud-native services (Cosmos DB-style document stores, Blob Storage, queue-based event-driven
+                    workflows).
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <ul>
+                  <li>
+                    Architected microservices in Java, Python, and Go on Kubernetes and cloud platforms, applying
+                    cloud-native architecture, scalability, and performance optimization to achieve 99.99% uptime and 40%
+                    faster API response times for 40K+ users; led a 12-person engineering team through full SDLC, cutting
+                    production incidents 50%.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>Agent systems, retrieval products, and source links</h2>
+            <p>
+              Demo and source-code links are separated wherever a live demo exists.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card featured reveal">
+              <h3>AskMyStore</h3>
+              <p>
+                End-to-end RAG application with document ingestion, vector embedding, semantic retrieval, and grounded
+                LLM Q&amp;A over a commerce knowledge base.
+              </p>
+              <div class="tags">
+                <span>RAG</span>
+                <span>FastAPI</span>
+                <span>Vector search</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                Agentic LLM application using LangChain with multi-tool orchestration, web search, Wikipedia lookup,
+                zero-shot reasoning, and fusion prompting.
+              </p>
+              <div class="tags">
+                <span>Agent</span>
+                <span>Tool-use</span>
+                <span>LangChain</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>TradeSentinel</h3>
+              <p>
+                Market monitoring dashboard focused on signal visibility, portfolio state, and practical decision
+                support for active workflows.
+              </p>
+              <div class="tags">
+                <span>Dashboard</span>
+                <span>Signals</span>
+                <span>Monitoring</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>
+                Scalable social platform with front-end flows, REST integration, persistence, and end-to-end product
+                paths.
+              </p>
+              <div class="tags">
+                <span>Full stack</span>
+                <span>REST</span>
+                <span>Persistence</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Real-Time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming analytics pipeline ingesting market data with Python and PySpark, centered on reliable data
+                movement and signal generation.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>PySpark</span>
+                <span>Streaming</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Performance-aware C/C++ feed handler focused on multicast networking, protocol parsing, event handling,
+                and low-latency constraints.
+              </p>
+              <div class="tags">
+                <span>C++</span>
+                <span>Networking</span>
+                <span>Performance</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>EXPOS Experimental Operating System</h3>
+              <p>
+                Operating-system project covering paging, scheduling, process management, system calls, and low-level
+                debugging discipline.
+              </p>
+              <div class="tags">
+                <span>OS</span>
+                <span>C</span>
+                <span>Systems</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Linux Character Device Driver</h3>
+              <p>
+                Kernel-level driver work with open/read/write/release/ioctl behavior and tight feedback between code,
+                logs, and system behavior.
+              </p>
+              <div class="tags">
+                <span>C</span>
+                <span>Kernel</span>
+                <span>Driver</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Verilog processor with custom ISA, ALU, control unit, and simulation-oriented verification thinking.
+              </p>
+              <div class="tags">
+                <span>Verilog</span>
+                <span>RISC</span>
+                <span>Hardware</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS audio app for recording and transforming voice playback, showing mobile interaction, state, and
+                user-flow implementation.
+              </p>
+              <div class="tags">
+                <span>iOS</span>
+                <span>Audio</span>
+                <span>Mobile</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Publication</p>
+            <h2>Recommendation research behind retrieval and ranking instincts</h2>
+            <p>
+              The IEEE paper compared collaborative, content-based, and hybrid recommendation models through feature
+              engineering and improved error functions. That same measurement habit carries into embedding ranking,
+              retrieval quality, and agent output evaluation.
+            </p>
+          </div>
+          <div class="research-card reveal">
+            <h3>A Comparative Study of Movie Recommendation Systems</h3>
+            <p>
+              Research on recommendation models with source code and certificate linked separately.
+            </p>
+            <div class="project-links">
+              <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Dev Kumar</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
